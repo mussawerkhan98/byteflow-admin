@@ -2468,6 +2468,7 @@ export const amcBlocks: HomeBlockDef[] = [
 export const servicePageList = [
   { slug: "cyber-security", name: "Cyber Security" },
   { slug: "system-integration", name: "System Integration" },
+  { slug: "cctv-installation-dubai", name: "CCTV Installation" },
   { slug: "data-backup-recovery", name: "Data Backup & Recovery" },
   { slug: "cloud-services-dubai", name: "Cloud Services" },
   { slug: "website-development", name: "Website / Apps / Bots" },
