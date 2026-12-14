@@ -16,6 +16,7 @@
  */
 const SERVICE_PAGES = new Set([
   "it-amc-services-dubai",
+  "cctv-installation-dubai",
   "cyber-security",
   "system-integration",
   "data-backup-recovery",
